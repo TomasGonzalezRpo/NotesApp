@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "NotesApp",
+    "slug": "notesapp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "notesapp",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#f0f4ff"
+      },
+      "package": "com.uniremington.notesapp"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-asset",
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
